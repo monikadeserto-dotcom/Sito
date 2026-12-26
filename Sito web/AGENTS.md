@@ -10,7 +10,8 @@ Questo è il portfolio personale di Monika. È un sito statico: non richiede fra
 - `contacts.html`: contatti.
 - `styles.css`: stile, layout e adattamento a telefoni e tablet.
 - `script.js`: selettore italiano/inglese, menu mobile e galleria ingrandita.
-- `assets/`: immagini del sito. Le opere attuali sono dimostrative.
+- `assets/`: immagini usate dalle pagine pubblicate.
+- `../quadri/`: cartella principale dove Monika aggiunge i dipinti originali da inserire nel sito.
 - `../Avvia sito.command`: launcher per avviare il sito con doppio clic.
 
 ## Regole per le modifiche future
@@ -20,7 +21,9 @@ Questo è il portfolio personale di Monika. È un sito statico: non richiede fra
 - Mantieni coerenti intestazione, navigazione e piè di pagina in tutte e quattro le pagine.
 - Mantieni il layout leggibile su computer e dispositivi mobili.
 - Non inventare dati personali, biografia, indirizzi e-mail o profili social. L’indirizzo `monika@example.com` è un segnaposto: sostituiscilo solo quando Monika fornisce quello corretto.
-- Se Monika fornisce i dipinti originali, usa quelli al posto delle immagini dimostrative e aggiorna descrizioni e didascalie in entrambe le lingue.
+- Quando Monika chiede di aggiungere opere, controlla `../quadri/`, usa i dipinti che ha messo lì e copiali in `assets/` senza spostare o modificare gli originali. GitHub Pages pubblica solo `Sito web`, quindi ogni immagine usata dal sito deve avere anche una copia in `assets/`.
+- Aggiorna la galleria e, quando ha senso, l’immagine in evidenza della Home. Mantieni descrizioni accessibili e didascalie in italiano e inglese; non inventare titolo, tecnica o dimensioni che Monika non ha fornito.
+- Le immagini dimostrative possono essere sostituite gradualmente con i dipinti originali presenti in `../quadri/`.
 - Non spostare il sito fuori da questa cartella senza aggiornare il launcher nella cartella principale.
 
 ## Modificare il sito con ChatGPT
